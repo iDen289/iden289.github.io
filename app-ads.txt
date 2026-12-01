@@ -12,7 +12,7 @@ google.com, pub-6605451394844401, DIRECT, f08c47fec0942fa0
 google.com, pub-9966962268328280, DIRECT, f08c47fec0942fa0
 google.com, pub-7412758971890594, DIRECT, f08c47fec0942fa0
 
-#=== cas (https://cas.ai/app-ads.txt) — 8003
+#=== cas (https://cas.ai/app-ads.txt) — 8008
 cas.ai, 922e6092, DIRECT
 google.com, pub-1022958838828668, DIRECT, f08c47fec0942fa0
 google.com, pub-1666359843582959, DIRECT, f08c47fec0942fa0
@@ -3956,6 +3956,13 @@ eskimi.com, 2020001323, RESELLER
 eskimi.com, 2020001345, RESELLER
 eskimi.com, 22950519347, RESELLER
 essentiads.com, 32d9f147, DIRECT
+essentiads.com, 32d9f147, RESELLER
+toponad.com, 16aeaeeab92738, RESELLER, 1d49fe424a1a456d
+pwr-games.com, 843081, RESELLER
+triplelift.com, 14805, RESELLER, 6c33edb13117fd86
+adplify.ai, 792996, RESELLER
+toponad.com, 16aeaeeab92738, DIRECT, 1d49fe424a1a456d
+media.net, 8CU47UKG7, RESELLER
 evermont.io, 1012, RESELLER
 evermont.io, 1013, RESELLER
 evermont.io, 1014, RESELLER
@@ -5163,7 +5170,6 @@ tradplusad.com, e3ff5ce90c0386d6, DIRECT
 tradplusad.com, ec5187c7b68535db, DIRECT
 triplelift.com, 14702, RESELLER, 6c33edb13117fd86
 triplelift.com, 14747, RESELLER, 6c33edb13117fd86
-triplelift.com, 14805, RESELLER, 6c33edb13117fd86
 triplelift.com, 14814, RESELLER, 6c33edb13117fd86
 triplelift.com, 14829, RESELLER, 6c33edb13117fd86
 triplelift.com, 14922, RESELLER, 6c33edb13117fd88
@@ -7139,7 +7145,6 @@ pwr-games.com, 843072, RESELLER
 pwr-games.com, 843075, RESELLER
 pwr-games.com, 843076, RESELLER
 pwr-games.com, 843079, RESELLER
-pwr-games.com, 843081, RESELLER
 qntv.io, 7741225, RESELLER
 rediads.com, 1033229, RESELLER
 rediads.com, 1033233, RESELLER
